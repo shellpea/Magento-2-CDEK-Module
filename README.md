@@ -1,4 +1,5 @@
 # Shellpea_CDEK модуль
+[Made by Shellpea](https://shellpea.com/)
 
 <font color='green'>**Модуль интеграции со службой доставки СДЭК для Magento 2.4.6 и выше.** </font>
 ________________
