@@ -1,5 +1,6 @@
 {
   "name": "shellpea/magento-cdek-shipping",
+  "homepage": "https://shellpea.com",
   "version": "1.0.0",
   "description": "CDEK shipping module for Magento 2",
   "type": "magento2-module",
